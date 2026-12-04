@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-space-grotesk), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #05070d;
+  --color-elevated: #0a0f1d;
+  --color-card: rgba(13, 19, 36, 0.72);
+  --color-electric: #3b82f6;
+  --color-cyan: #22d3ee;
+  --color-violet: #8b5cf6;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-canvas: #05070d;
+  --bg-elevated: #0a0f1d;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+}
+
+html {
+  background-color: #05070d;
+  color: #f8fafc;
+  scroll-behavior: smooth;
+  scroll-padding-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #05070d;
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(34, 211, 238, 0.25);
+  color: #f8fafc;
+}
+
+/* Subtle architectural grid overlay */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Studio glass surface */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.78), rgba(8, 12, 24, 0.88));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.02) inset,
+    0 24px 48px -24px rgba(2, 6, 23, 0.85);
+}
+
+.glass-panel-hover {
+  transition:
+    border-color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(56, 189, 248, 0.34);
+  box-shadow:
+    0 0 0 1px rgba(56, 189, 248, 0.08) inset,
+    0 28px 60px -24px rgba(34, 211, 238, 0.16);
+}
+
+/* Subtle shimmer hairline */
+@keyframes pulse-slow {
+  0%,
+  100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-slow {
+    animation: none;
+    opacity: 0.6;
+  }
+}

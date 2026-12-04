@@ -1,0 +1,67 @@
+import { StatItem } from '@/types/portfolio';
+
+export const IMPACT_STATS: StatItem[] = [
+  {
+    id: 'leetcode-solved',
+    value: 800,
+    suffix: '+',
+    label: 'LeetCode Problems',
+    sublabel: 'Algorithmic problems solved',
+    accent: 'blue',
+  },
+  {
+    id: 'codeforces-solved',
+    value: 250,
+    suffix: '+',
+    label: 'Codeforces Problems',
+    sublabel: 'Competitive programming practice',
+    accent: 'cyan',
+  },
+  {
+    id: 'leetcode-rating',
+    value: 1875,
+    label: 'Max LeetCode Rating',
+    sublabel: 'Knight • Top 5% worldwide',
+    accent: 'violet',
+  },
+  {
+    id: 'codeforces-rating',
+    value: 1282,
+    label: 'Max Codeforces Rating',
+    sublabel: 'Pupil • Round 1103 Rank 1575',
+    accent: 'cyan',
+  },
+  {
+    id: 'cgpa',
+    value: 8.68,
+    decimals: 2,
+    label: 'B.Tech CGPA',
+    sublabel: 'ECE at MANIT Bhopal',
+    accent: 'blue',
+  },
+  {
+    id: 'genai-students',
+    value: 400,
+    suffix: '+',
+    label: 'Platform Students',
+    sublabel: 'Served by GenAI learning APIs',
+    accent: 'violet',
+  },
+  {
+    id: 'suvidha-workflows',
+    value: 10,
+    suffix: '+',
+    label: 'Citizen Workflows',
+    sublabel: 'Supported across Suvidha kiosk',
+    accent: 'cyan',
+  },
+  {
+    id: 'vision-funding',
+    value: 20000,
+    prefix: '₹',
+    suffix: '+',
+    label: 'Funding Secured',
+    sublabel: 'Through Vision MANIT outreach',
+    accent: 'blue',
+  },
+];
